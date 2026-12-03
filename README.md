@@ -1,7 +1,7 @@
 # Three.js miner with varied first drafts
 
-For each prompt image the competition witness supplies first drafts that each stress a different aspect of the object.
-Their renders are compared with the image and the leading ones are improved round by round within the per-prompt limits.
+For each prompt image the competition witness supplies drafts that each stress a different aspect of the object.
+Renders are compared with the image, slanted long objects keep their angle, and a photo-matching checklist guides rewrites.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
